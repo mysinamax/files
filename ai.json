@@ -585,7 +585,7 @@
     {
       "name": "⑵KataBump部署直播",
       "type": 0,
-      "url": "http://145.239.65.119:20218/all.m3u",
+      "url": "http://145.239.65.119:20218/live.txt",
       "timeout": 10,
       "changeable": 1,
       "playerType": 2,
